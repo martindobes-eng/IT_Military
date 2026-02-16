@@ -1,0 +1,1 @@
+print("Military mode activated")
