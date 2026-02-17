@@ -1,18 +1,22 @@
-# IT_Military – Expenses Mini Project
+# IT_Military – Expenses Analysis Mini Project
 
-Simple Python script using pandas + matplotlib:
+## 📌 Overview
+This is a simple Python data analysis project using:
+- pandas
+- matplotlib
+
+The script:
 - groups expenses by category
-- prints summary
-- exports chart to `expenses_chart.png`
+- prints a summary
+- exports a bar chart as PNG
 
-## Run
+---
+
+## 🚀 How to run
+
 ```bash
 python expenses.py
 
 
-Pak commitni README:
-```bash
-git add README.md
-git commit -m "Add README"
 
 
